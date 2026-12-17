@@ -25,7 +25,7 @@ e2:
       high:
         cmh: 38
 
-e2-4speed
+e2-4speed:
   name: LUNOS e2 (4-speed)
   model_number: e2
   controller_coding: 4
