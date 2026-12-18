@@ -212,7 +212,7 @@ e2-60:
     medium:
         cmh: 30
     high:
-        cmg: 60
+        cmh: 60
 
 ego:
   name: LUNOS eGO

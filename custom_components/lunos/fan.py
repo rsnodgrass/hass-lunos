@@ -364,8 +364,8 @@ class LUNOSFan(FanEntity):
             cfm_for_mode: float = behavior['cfm']
             cfm = cfm_for_mode * fan_multiplier
             cmh = cfm_for_mode * fan_multiplier * CFM_TO_CMH
-        elif 'chm' in behavior:
-            chm_for_mode: float = behavior['chm']
+        elif 'cmh' in behavior:
+            chm_for_mode: float = behavior['cmh']
             cmh = chm_for_mode * fan_multiplier
             cfm = chm_for_mode * fan_multiplier / CFM_TO_CMH
 
